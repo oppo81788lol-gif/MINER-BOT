@@ -1,0 +1,39 @@
+{
+  "name": "Naruto Miner Bot",
+  "host": "livebearer.aternos.host",
+  "port": 45952,
+  "botName": "MinerBot",
+  "owner": "NARUTO BOY8757",
+  "version": "1.21.11",
+  "godMode": true,
+  "autoDeliver": true,
+  "maxExploreSteps": 12,
+  "reconnectSeconds": 20,
+  "antiAfk": {
+    "enabled": true,
+    "intervalSeconds": 12
+  },
+  "autoLoginPassword": "",
+  "chatMessages": {
+    "enabled": false,
+    "intervalMinutes": 10,
+    "messages": [
+      "Hello!"
+    ]
+  },
+  "ai": {
+    "enabled": true,
+    "order": [
+      "gemini",
+      "deepseek",
+      "openai",
+      "claude"
+    ],
+    "geminiModel": "gemini-flash-latest",
+    "model": "claude-haiku-5-5"
+  },
+  "autoUpgrade": true,
+  "autoUpgradeTo": "iron",
+  "stuckSeconds": 45,
+  "allowGive": true
+}
